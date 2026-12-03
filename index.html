@@ -7,109 +7,293 @@
       rel="stylesheet"
       href="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
     />
+    <link rel="stylesheet" href="./css/style.css" />
     <title>Document</title>
   </head>
   <body>
     <div class="m-5 p-5 bg-info-subtle rounded">
-        <h2 class="text-center text-body">Juego de generacion</h2>
-        <div >
-      <form action="" class="input-group mb-3">
-        <input
-          type="text"
-          class="form-control"
-          placeholder="Dime tu nombre"
-          aria-label="Dime tu nombre"
-          aria-describedby="button-addon2"
-        />
-        <button
-          class="btn btn-outline-secondary"
-          type="button"
-          id="button-addon2"
-        >
-          Button
-        </button>
-      </form>
-      <form action="" class=" w-100 input-group mb-3">
-        <input
-          type="number"
-          class="form-control"
-          placeholder="Dime tu edad"
-          aria-label="Dime tu edad"
-          aria-describedby="button-addon2"
-          min="1"
-        />
-        <button
-          class="btn btn-outline-secondary"
-          type="button"
-          id="button-addon2"
-        >
-          Button
-        </button>
-      </form>
+      <h2 class="text-center text-body">Juego de generacion</h2>
+      <div>
+        <form action="" class="input-group mb-3">
+          <input
+            type="text"
+            class="form-control"
+            placeholder="Dime tu nombre"
+            aria-label="Dime tu nombre"
+            aria-describedby="btnNombre"
+          />
+          <button
+            class="btn btn-outline-secondary"
+            type="button"
+            id="btnNombre"
+          >
+            Button
+          </button>
+        </form>
+        <form action="" class="w-100 input-group mb-3">
+          <input
+            type="number"
+            class="form-control"
+            placeholder="Dime tu edad"
+            aria-label="Dime tu edad"
+            aria-describedby="btnEdad"
+            min="1"
+          />
+          <button class="btn btn-outline-secondary" type="button" id="btnEdad">
+            Button
+          </button>
+        </form>
 
-      <div class="dropdown  mb-3">
-        <button
-          class="btn btn-secondary dropdown-toggle w-100"
-          type="button"
-          data-bs-toggle="dropdown"
-          aria-expanded="false"
-        >
-          Sexo
-        </button>
-        <ul class="dropdown-menu w-100">
-          <li><a class="dropdown-item" href="#">Hombre</a></li>
-          <li><a class="dropdown-item" href="#">Mujer</a></li>
+        <div class="dropdown mb-3">
+          <button
+            class="btn btn-secondary dropdown-toggle w-100"
+            type="button"
+            data-bs-toggle="dropdown"
+            aria-expanded="false"
+          >
+            Sexo
+          </button>
+          <ul class="dropdown-menu w-100">
+            <li><a class="dropdown-item" href="#">Hombre</a></li>
+            <li><a class="dropdown-item" href="#">Mujer</a></li>
+          </ul>
+        </div>
+        <form action="" class="input-group mb-3 w-100">
+          <input
+            type="text"
+            class="form-control"
+            placeholder="Dime tu peso(kg)"
+            aria-label="Dime tu peso(kg)"
+            aria-describedby="btnPeso"
+          />
+          <button class="btn btn-outline-secondary" type="button" id="btnPeso">
+            Button
+          </button>
+        </form>
+        <form action="" class="input-group mb-3 w-100">
+          <input
+            type="text"
+            class="form-control"
+            placeholder="Dime tu altura(cm)"
+            aria-label="Dime tu altura(cm)"
+            aria-describedby="btnAltura"
+          />
+          <button
+            class="btn btn-outline-secondary"
+            type="button"
+            id="btnAltura"
+          >
+            Button
+          </button>
+        </form>
       </div>
-      <form action="" class="input-group mb-3 w-100">
-        <input
-          type="text"
-          class="form-control"
-          placeholder="Dime tu peso"
-          aria-label="Dime tu peso"
-          aria-describedby="button-addon2"
-        />
-        <button
-          class="btn btn-outline-secondary"
-          type="button"
-          id="button-addon2"
-        >
-          Button
-        </button>
-      </form>
-      <form action="" class="input-group mb-3 w-100">
-        <input
-          type="text"
-          class="form-control"
-          placeholder="Dime tu altura"
-          aria-label="Dime tu altura"
-          aria-describedby="button-addon2"
-        />
-        <button
-          class="btn btn-outline-secondary"
-          type="button"
-          id="button-addon2"
-        >
-          Button
-        </button>
-      </form>
-     </div>
-     <div>
-      <div id="botonestp2"  class=" d-flex ">
-        <button id="btnMostrar" type="button" class="btn btn-secondary btn-lg w-100 me-3">
-          Mostrar informacion
-        </button>
-        <button id="btnGen" type="button" class="btn btn-secondary btn-lg w-100 mx-3">
-          Mostrar generacion
-        </button>
-        <button id="btnMayor" type="button" class="btn btn-secondary btn-lg w-100 mx-3">
-          Mostrar mayoria de edad
-        </button>
-        <button id="btnDni" type="button" class="btn btn-secondary btn-lg w-100 ms-3">
-          Generar dni
-        </button>
+      <div>
+        <div id="botonestp2" class="d-flex">
+          <button
+            id="btnMostrar"
+            type="button"
+            class="btn btn-secondary btn-lg w-100 me-3"
+          >
+            Mostrar informacion
+          </button>
+          <button
+            id="btnGen"
+            type="button"
+            class="btn btn-secondary btn-lg w-100 mx-3"
+          >
+            Mostrar generacion
+          </button>
+          <button
+            id="btnMayor"
+            type="button"
+            class="btn btn-secondary btn-lg w-100 mx-3"
+          >
+            Mostrar mayoria de edad
+          </button>
+          <button
+            id="btnDni"
+            type="button"
+            class="btn btn-secondary btn-lg w-100 ms-3"
+          >
+            Generar dni
+          </button>
+        </div>
       </div>
-     </div>
     </div>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+    <div class="m-5">
+      <div
+        class="card bg-purple my-3 text-light text-center d-none"
+        id="mostrarInformacion"
+      >
+        <div class="card-header">Informacion</div>
+        <div class="card-body">
+          <figure>
+            <blockquote class="blockquote">
+              <p>A well-known quote, contained in a blockquote element.</p>
+            </blockquote>
+          </figure>
+        </div>
+      </div>
+      <div
+        class="card bg-purple my-3 text-light text-center d-none"
+        id="mostrarGeneracion"
+      >
+        <div class="card-header">Generacion</div>
+        <div class="card-body">
+          <figure>
+            <blockquote class="blockquote">
+              <p>A well-known quote, contained in a blockquote element.</p>
+            </blockquote>
+          </figure>
+        </div>
+      </div>
+      <div
+        class="card bg-purple my-3 text-light text-center d-none"
+        id="mostrarMayoria"
+      >
+        <div class="card-header">Mayoria de edad</div>
+        <div class="card-body">
+          <figure>
+            <blockquote class="blockquote">
+              <p>A well-known quote, contained in a blockquote element.</p>
+            </blockquote>
+          </figure>
+        </div>
+      </div>
+    </div>
+    <div>
+      <h2>tareas</h2>
+      <div class="card m-5 bg-info-subtle">
+        <div class="card-header">
+          <div class="input-group mb-3">
+            <input
+              type="text"
+              class="form-control"
+              placeholder="Recipient’s username"
+              aria-label="Recipient’s username"
+              aria-describedby="input-tareas"
+            />
+            <button
+              class="btn btn-outline-secondary"
+              type="button"
+              id="btnTareas"
+            >
+              Button
+            </button>
+          </div>
+        </div>
+        <div class="card-body">
+          <figure>
+            <blockquote class="blockquote">
+              <ul id="tareas"></ul>
+            </blockquote>
+          </figure>
+        </div>
+      </div>
+    </div>
+    <div>
+      <h2>Reloj</h2>
+      <div class="card m-5 bg-info-subtle">
+        <h3
+          class="card-header text-body-secondary text-center my-3 fs-1"
+          id="fecha"
+        ></h3>
+        <div class="card-body">
+          <h3 class="text-body-secondary text-center my-3 fs-1" id="hora"></h3>
+        </div>
+      </div>
+    </div>
+    <div>
+      <h2>Cronometro</h2>
+      <div class="card m-5 bg-info-subtle">
+        <h3
+          class="card-header text-body-secondary text-center my-3 fs-1"
+          id="tiempo"
+        >
+          inicio
+        </h3>
+        <div class="card-body">
+          <h3
+            class="text-body-secondary text-center my-3 fs-1"
+            id="botonesTemp"
+          >
+            <div class="btn-group" role="group" aria-label="Basic example">
+              <button type="button" class="btn btn-danger" id="play">
+                Start
+              </button>
+              <button type="button" class="btn btn-secondary" id="reset">
+                reset
+              </button>
+              <button type="button" class="btn btn-secondary" id="pausaCrono">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 16 16"
+                  width="16"
+                  height="16"
+                >
+                  <path
+                    d="M13.378 6.948a1.2 1.2 0 0 1 0 2.103l-8 4.397A1.2 1.2 0 0 1 3.6 12.397V3.602A1.2 1.2 0 0 1 5.378 2.55z"
+                  ></path>
+                </svg>
+              </button>
+            </div>
+          </h3>
+        </div>
+      </div>
+    </div>
+    <div>
+      <h2>Temporizador</h2>
+      <div class="card m-5 bg-info-subtle">
+        <h3
+          class="card-header text-body-secondary text-center my-3 fs-1"
+          id="tempo"
+        >
+          Iniciar
+        </h3>
+        <div class="card-body">
+          <div class="input-group mb-3">
+            <input
+              type="text"
+              class="form-control"
+              placeholder=""
+              aria-label="Example text with button addon"
+              aria-describedby="Temporizador"
+              id="Temporizador"
+            />
+          </div>
+          <h3
+            class="text-body-secondary text-center my-3 fs-1"
+            id="botonesTemp"
+          >
+            <div class="btn-group" role="group" aria-label="Basic example">
+              <button type="button" class="btn btn-danger" id="playTemp">
+                Start
+              </button>
+              <button type="button" class="btn btn-secondary" id="resetTemp">
+                reset
+              </button>
+              <button type="button" class="btn btn-secondary" id="pausaTemp">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 16 16"
+                  width="16"
+                  height="16"
+                >
+                  <path
+                    d="M13.378 6.948a1.2 1.2 0 0 1 0 2.103l-8 4.397A1.2 1.2 0 0 1 3.6 12.397V3.602A1.2 1.2 0 0 1 5.378 2.55z"
+                  ></path>
+                </svg>
+              </button>
+            </div>
+          </h3>
+        </div>
+      </div>
+    </div>
+    <script src="./js/ejercicio-6.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+      crossorigin="anonymous"
+    ></script>
   </body>
 </html>
